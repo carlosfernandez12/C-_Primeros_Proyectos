@@ -1,0 +1,14 @@
+C:\Users\Axelitoblue\Documents\Axel_Kimston\c#\holaAxel\bin\Debug\net9.0\holaAxel.exe
+C:\Users\Axelitoblue\Documents\Axel_Kimston\c#\holaAxel\bin\Debug\net9.0\holaAxel.deps.json
+C:\Users\Axelitoblue\Documents\Axel_Kimston\c#\holaAxel\bin\Debug\net9.0\holaAxel.runtimeconfig.json
+C:\Users\Axelitoblue\Documents\Axel_Kimston\c#\holaAxel\bin\Debug\net9.0\holaAxel.dll
+C:\Users\Axelitoblue\Documents\Axel_Kimston\c#\holaAxel\bin\Debug\net9.0\holaAxel.pdb
+C:\Users\Axelitoblue\Documents\Axel_Kimston\c#\holaAxel\obj\Debug\net9.0\holaAxel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Axelitoblue\Documents\Axel_Kimston\c#\holaAxel\obj\Debug\net9.0\holaAxel.AssemblyInfoInputs.cache
+C:\Users\Axelitoblue\Documents\Axel_Kimston\c#\holaAxel\obj\Debug\net9.0\holaAxel.AssemblyInfo.cs
+C:\Users\Axelitoblue\Documents\Axel_Kimston\c#\holaAxel\obj\Debug\net9.0\holaAxel.csproj.CoreCompileInputs.cache
+C:\Users\Axelitoblue\Documents\Axel_Kimston\c#\holaAxel\obj\Debug\net9.0\holaAxel.dll
+C:\Users\Axelitoblue\Documents\Axel_Kimston\c#\holaAxel\obj\Debug\net9.0\refint\holaAxel.dll
+C:\Users\Axelitoblue\Documents\Axel_Kimston\c#\holaAxel\obj\Debug\net9.0\holaAxel.pdb
+C:\Users\Axelitoblue\Documents\Axel_Kimston\c#\holaAxel\obj\Debug\net9.0\holaAxel.genruntimeconfig.cache
+C:\Users\Axelitoblue\Documents\Axel_Kimston\c#\holaAxel\obj\Debug\net9.0\ref\holaAxel.dll
